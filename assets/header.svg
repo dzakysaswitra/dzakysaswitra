@@ -47,9 +47,9 @@
 
   <!-- Left Editorial Block -->
   <g>
-    <!-- University / GPA Pill -->
-    <rect x="56" y="34" width="386" height="26" rx="13" fill="#10B981" fill-opacity="0.10" stroke="#10B981" stroke-opacity="0.38" stroke-width="1"/>
-    <text x="72" y="51" class="pill-text">UNIVERSITAS DIPONEGORO  •  STATISTICS  •  GPA 3.90</text>
+    <!-- University / Focus Pill -->
+    <rect x="56" y="34" width="394" height="26" rx="13" fill="#10B981" fill-opacity="0.10" stroke="#10B981" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="72" y="51" class="pill-text">UNIVERSITAS DIPONEGORO  •  STATISTICS  •  INDONESIA</text>
 
     <!-- Primary Title -->
     <text x="56" y="114" class="hero-name">Dzaky Saswitra</text>
