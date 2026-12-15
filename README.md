@@ -5,7 +5,7 @@
   <br/>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1100&color=34D399&center=true&vCenter=true&width=640&lines=Statistics+Undergraduate+%40+Universitas+Diponegoro+(GPA+3.90%2F4.00);Quantitative+Risk+%E2%80%A2+Time+Series+Forecasting+%E2%80%A2+Statistical+Modeling;Turning+complex+data+into+financial+%26+public-policy+decisions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1100&color=34D399&center=true&vCenter=true&width=640&lines=Statistics+Undergraduate+%40+Universitas+Diponegoro;Quantitative+Risk+%E2%80%A2+Time+Series+Forecasting+%E2%80%A2+Statistical+Modeling;Turning+complex+data+into+financial+%26+public-policy+decisions" alt="Typing SVG" />
   </a>
 
   <p align="center">
@@ -21,7 +21,7 @@
 
 ### Overview & Focus
 
-Undergraduate Statistics student at **Universitas Diponegoro** (**GPA 3.90/4.00**) focusing on **Quantitative Risk Analytics, Statistical Modeling, Time Series Forecasting, and Interactive Data Dashboards**. Experienced in structural credit risk & systemic tail-spillover modeling, econometric and machine learning pipelines, interactive public-policy dashboards, and government treasury data operations.
+Undergraduate Statistics student at **Universitas Diponegoro** focusing on **Quantitative Risk Analytics, Statistical Modeling, Time Series Forecasting, and Interactive Data Dashboards**. Experienced in structural credit risk & systemic tail-spillover modeling, econometric and machine learning pipelines, interactive public-policy dashboards, and government treasury data operations.
 
 - **3rd Place**, Dashboard Analysis Competition **Gelar Rasa 2026** (HIMASADA UPN "Veteran" Jawa Timur) — *Team BigDonss*.
 - **Intern — Treasury Section (Seksi Perbendaharaan)**, Kantor Pengawasan dan Pelayanan Bea dan Cukai (**KPPBC TMP Tanjung Emas**, Jul–Aug 2026) — consolidated multi-file treasury transactions into a structured master dataset, processed 5-year historical archives, and validated STPNP & state-revenue billing records.
