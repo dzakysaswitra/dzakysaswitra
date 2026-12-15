@@ -71,16 +71,15 @@ Undergraduate Statistics student at **Universitas Diponegoro** focusing on **Qua
 
 ### GitHub Analytics & Streak
 
-<div align="center">
+<p align="center">
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=dzakysaswitra&show_icons=true&count_private=true&bg_color=0B1120&title_color=34D399&icon_color=F59E0B&text_color=CBD5E1&border_color=1E293B&border_radius=10" alt="Dzaky Saswitra GitHub Stats" />
+  &nbsp;
+  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dzakysaswitra&layout=donut&langs_count=6&bg_color=0B1120&title_color=34D399&text_color=CBD5E1&border_color=1E293B&border_radius=10&cache_seconds=1800" alt="Most Used Languages" />
+</p>
 
-  <img height="158" src="https://github-readme-stats.vercel.app/api?username=dzakysaswitra&show_icons=true&count_private=true&bg_color=0B1120&title_color=34D399&icon_color=F59E0B&text_color=CBD5E1&border_color=1E293B&border_radius=10" alt="Dzaky Saswitra GitHub Stats" />
-  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dzakysaswitra&layout=compact&langs_count=6&bg_color=0B1120&title_color=34D399&text_color=CBD5E1&border_color=1E293B&border_radius=10&cache_seconds=1800" alt="Top Languages" />
-
-  <br/>
-
-  <img height="158" src="https://streak-stats.demolab.com/?user=dzakysaswitra&background=0B1120&border=1E293B&stroke=1E293B&ring=10B981&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=34D399&sideLabels=94A3B8&dates=64748B&border_radius=10" alt="Dzaky Saswitra GitHub Streak" />
-
-</div>
+<p align="center">
+  <img height="168" src="https://streak-stats.demolab.com/?user=dzakysaswitra&background=0B1120&border=1E293B&stroke=1E293B&ring=10B981&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=34D399&sideLabels=94A3B8&dates=64748B&border_radius=10" alt="Dzaky Saswitra GitHub Streak" />
+</p>
 
 <!-- Uncomment Contribution Snake once .github/workflows/snake.yml has run and created the `output` branch:
 ---
