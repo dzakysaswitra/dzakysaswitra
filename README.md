@@ -1,6 +1,9 @@
 <div align="center">
 
-  <img src="./assets/header.svg" width="100%" alt="Dzaky Saswitra — Quantitative Risk, Statistical Modeling, Time Series & Data Analytics" />
+  <picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dzakysaswitra/dzakysaswitra/main/assets/header_light.svg" />
+  <img src="./assets/header.svg" width="100%" alt="Dzaky Saswitra: Quantitative Risk, Statistical Modeling, Time Series & Data Analytics" />
+</picture>
 
   <br/>
 
@@ -98,5 +101,8 @@ Undergraduate Statistics student at **Universitas Diponegoro** focusing on **Qua
 ---
 
 <div align="center">
+  <picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dzakysaswitra/dzakysaswitra/main/assets/footer_light.svg" />
   <img src="./assets/footer.svg" width="100%" alt="Dzaky Saswitra Footer" />
+</picture>
 </div>
